@@ -29,7 +29,7 @@
     "@types/bcryptjs": "^2.4.6",
     "@types/leaflet": "^1.9.21",
     "@types/pg": "^8.20.0",
-    "@vitest/ui": "^4.1.5",
+    "@vitest/ui": "^4.1.8",
     "bcryptjs": "^3.0.3",
     "jose": "^6.2.2",
     "leaflet": "^1.9.4",
